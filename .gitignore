@@ -2,9 +2,9 @@ dist/
 
 # Node.js
 node_modules/
-package-lock.json
 
 # Stream Deck files
-*.sdPlugin/bin
+*.sdPlugin/bin/*
+!*.sdPlugin/bin/package-lock.json
 *.sdPlugin/logs
 *.streamDeckPlugin

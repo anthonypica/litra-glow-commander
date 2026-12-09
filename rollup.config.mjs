@@ -56,7 +56,7 @@ const config = {
     {
       name: "npm-install-runtime-dependencies",
       writeBundle() {
-        execSync("npm install --omit=dev", {
+        execSync("npm ci --omit=dev", {
           cwd: `${sdPlugin}/bin`,
           stdio: "inherit"
         });
