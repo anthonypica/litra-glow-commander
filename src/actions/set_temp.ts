@@ -4,7 +4,7 @@ import { flashLight, getLightBySerialNumber, sendLightsToUI } from "../global";
 import { getTemperatureInKelvin, getMaximumTemperatureInKelvinForDevice, setTemperatureInKelvin, getMinimumTemperatureInKelvinForDevice } from "litra";
 import { ValueActionSettings, getValueActionSettings } from "../settings";
 
-@action({ UUID: "com.eladavron.litra-glow-commander.set-temperature" })
+@action({ UUID: "com.graythought.litra-glow-commander.set-temperature" })
 export class SetTemperature extends SingletonAction<ValueActionSettings> {
     currentSettings!: ValueActionSettings;
 

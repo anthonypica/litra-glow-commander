@@ -4,7 +4,7 @@ import { flashLight, getLightBySerialNumber, sendLightsToUI } from "../global";
 import { turnOn, turnOff, isOn } from "litra";
 import { ActionSettings, getActionSettings } from "../settings";
 
-@action({ UUID: "com.eladavron.litra-glow-commander.light-on" })
+@action({ UUID: "com.graythought.litra-glow-commander.light-on" })
 export class LightOnAction extends SingletonAction<ActionSettings> {
     currentSettings!: ActionSettings;
 

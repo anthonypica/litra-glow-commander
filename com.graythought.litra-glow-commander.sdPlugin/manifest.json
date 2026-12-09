@@ -1,10 +1,10 @@
 {
-	"Name": "Litra Glow Commander",
+	"Name": "Litra Glow Commander (AP)",
 	"Version": "1.0.0.3",
 	"Author": "Elad Avron",
-	"UUID": "com.eladavron.litra-glow-commander",
-	"URL": "https://github.com/eladavron/litra-glow-commander",
-	"Category": "Litra Glow Commander",
+	"UUID": "com.graythought.litra-glow-commander",
+	"URL": "https://github.com/anthonypica/litra-glow-commander",
+	"Category": "Litra Glow Commander (AP)",
 	"CategoryIcon": "imgs/logi_outline",
 	"CodePath": "bin/plugin.js",
 	"Description": "Control Litra Glow lights from StreamDeck",
@@ -13,7 +13,7 @@
 	"Actions": [
 		{
 			"Name": "Toggle",
-			"UUID": "com.eladavron.litra-glow-commander.toggle",
+			"UUID": "com.graythought.litra-glow-commander.toggle",
 			"Icon": "imgs/actions/toggle_outline",
 			"Tooltip": "Toggles the state of the selected Litra Glow light(s).",
 			"PropertyInspectorPath": "ui/select-lights.html",
@@ -33,7 +33,7 @@
 		},
 		{
 			"Name": "Light Off",
-			"UUID": "com.eladavron.litra-glow-commander.light-off",
+			"UUID": "com.graythought.litra-glow-commander.light-off",
 			"Icon": "imgs/actions/toggle_outline",
 			"Tooltip": "Turns off the selected Litra Glow light(s).",
 			"PropertyInspectorPath": "ui/select-lights.html",
@@ -49,7 +49,7 @@
 		},
 		{
 			"Name": "Light On",
-			"UUID": "com.eladavron.litra-glow-commander.light-on",
+			"UUID": "com.graythought.litra-glow-commander.light-on",
 			"Icon": "imgs/actions/toggle_outline",
 			"Tooltip": "Turns on the selected Litra Glow light(s).",
 			"PropertyInspectorPath": "ui/select-lights.html",
@@ -65,7 +65,7 @@
 		},
 		{
 			"Name": "Brightness Up",
-			"UUID": "com.eladavron.litra-glow-commander.brightness-up",
+			"UUID": "com.graythought.litra-glow-commander.brightness-up",
 			"Icon": "imgs/actions/brightness_outline",
 			"Tooltip": "Increases the brightness of the selected Litra Glow light(s).",
 			"PropertyInspectorPath": "ui/set-increments.html",
@@ -81,7 +81,7 @@
 		},
 		{
 			"Name": "Brightness Down",
-			"UUID": "com.eladavron.litra-glow-commander.brightness-down",
+			"UUID": "com.graythought.litra-glow-commander.brightness-down",
 			"Icon": "imgs/actions/brightness_outline",
 			"Tooltip": "Decreases the brightness of the selected Litra Glow light(s).",
 			"PropertyInspectorPath": "ui/set-increments.html",
@@ -97,7 +97,7 @@
 		},
 		{
 			"Name": "Temperature Down",
-			"UUID": "com.eladavron.litra-glow-commander.temperature-down",
+			"UUID": "com.graythought.litra-glow-commander.temperature-down",
 			"Icon": "imgs/actions/temperature_outline",
 			"Tooltip": "Decreases the temperature of the selected Litra Glow light(s).",
 			"PropertyInspectorPath": "ui/set-increments.html",
@@ -113,7 +113,7 @@
 		},
 		{
 			"Name": "Temperature Up",
-			"UUID": "com.eladavron.litra-glow-commander.temperature-up",
+			"UUID": "com.graythought.litra-glow-commander.temperature-up",
 			"Icon": "imgs/actions/temperature_outline",
 			"Tooltip": "Increases the temperature of the selected Litra Glow light(s).",
 			"PropertyInspectorPath": "ui/set-increments.html",
@@ -129,7 +129,7 @@
 		},
 		{
 			"Name": "Set Brightness",
-			"UUID": "com.eladavron.litra-glow-commander.set-brightness",
+			"UUID": "com.graythought.litra-glow-commander.set-brightness",
 			"Icon": "imgs/actions/brightness_outline",
 			"Tooltip": "Sets the brightness of the selected Litra Glow light(s) to a specific value.",
 			"PropertyInspectorPath": "ui/set-value.html",
@@ -145,7 +145,7 @@
 		},
 		{
 			"Name": "Set Temperature",
-			"UUID": "com.eladavron.litra-glow-commander.set-temperature",
+			"UUID": "com.graythought.litra-glow-commander.set-temperature",
 			"Icon": "imgs/actions/temperature_outline",
 			"Tooltip": "Sets the temperature of the selected Litra Glow light(s) to a specific value.",
 			"PropertyInspectorPath": "ui/set-value.html",

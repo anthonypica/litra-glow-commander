@@ -4,7 +4,7 @@ import { flashLight, getLightBySerialNumber, sendLightsToUI } from "../global";
 import { getBrightnessInLumen, getMaximumBrightnessInLumenForDevice, setBrightnessInLumen, getMinimumBrightnessInLumenForDevice } from "litra";
 import { IncrementActionSettings, getIncrementActionSettings } from "../settings";
 
-@action({ UUID: "com.eladavron.litra-glow-commander.brightness-up" })
+@action({ UUID: "com.graythought.litra-glow-commander.brightness-up" })
 export class BrightnessUpAction extends SingletonAction<IncrementActionSettings> {
     currentSettings!: IncrementActionSettings;
 

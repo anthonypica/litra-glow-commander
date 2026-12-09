@@ -4,7 +4,7 @@ import { flashLight, getLightBySerialNumber, sendLightsToUI } from "../global";
 import { getTemperatureInKelvin, getMaximumTemperatureInKelvinForDevice, setTemperatureInKelvin, getMinimumTemperatureInKelvinForDevice } from "litra";
 import { IncrementActionSettings, getIncrementActionSettings } from "../settings";
 
-@action({ UUID: "com.eladavron.litra-glow-commander.temperature-up" })
+@action({ UUID: "com.graythought.litra-glow-commander.temperature-up" })
 export class TemperatureUp extends SingletonAction<IncrementActionSettings> {
     currentSettings!: IncrementActionSettings;
 

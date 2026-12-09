@@ -2,9 +2,35 @@ dist/
 
 # Node.js
 node_modules/
+npm-debug.log*
+*.tsbuildinfo
 
 # Stream Deck files
 *.sdPlugin/bin/*
 !*.sdPlugin/bin/package-lock.json
 *.sdPlugin/logs
 *.streamDeckPlugin
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.*
+
+# Claude Code
+.claude/
+
+# Editors (keep shared VS Code launch/settings)
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

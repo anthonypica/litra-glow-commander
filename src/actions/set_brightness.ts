@@ -4,7 +4,7 @@ import { flashLight, getLightBySerialNumber, sendLightsToUI } from "../global";
 import { getBrightnessInLumen, getMaximumBrightnessInLumenForDevice, setBrightnessPercentage }from "litra";
 import { ValueActionSettings, getValueActionSettings } from "../settings";
 
-@action({ UUID: "com.eladavron.litra-glow-commander.set-brightness" })
+@action({ UUID: "com.graythought.litra-glow-commander.set-brightness" })
 export class SetBrightness extends SingletonAction<ValueActionSettings> {
     currentSettings!: ValueActionSettings;
 

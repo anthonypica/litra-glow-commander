@@ -7,7 +7,7 @@ import url from "node:url";
 import { execSync } from "node:child_process";
 
 const isWatching = !!process.env.ROLLUP_WATCH;
-const sdPlugin = "com.eladavron.litra-glow-commander.sdPlugin";
+const sdPlugin = "com.graythought.litra-glow-commander.sdPlugin";
 const runtimePackageJson = {
   main: "plugin.js",
   dependencies: {
